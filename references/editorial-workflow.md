@@ -6,6 +6,7 @@
 
 | 任务 | 工具 | 解释 |
 |---|---|---|
+| 英文摘要、正文、Research in Context、投稿信的句长和节奏 | `scripts/sentence_rhythm.py` | 分节统计，详见[英文写作指南](english-rhythm.md) |
 | 套话、句段均匀、重复模式诊断 | `scripts/style_audit.py` | 报告可观察表达模式，不输出 AI 概率 |
 | 数字、引文、术语、立场词差异 | `scripts/content_lock.py` | 不证明命题、主语、作用对象或因果方向等价 |
 | 另一种内容保护比较 | `scripts/revision_guard.py` | 按输入需要选用；不与 content_lock 默认叠加 |
@@ -46,6 +47,7 @@
 以下输入名和长度值是示例；长度门槛应来自任务约束。
 
 ```sh
+python3 scripts/sentence_rhythm.py revised.md --strict
 python3 scripts/content_lock.py original.md revised.md --strict
 python3 scripts/revision_guard.py --help
 python3 scripts/revision_gate.py original.md revised.md --min-output-units 10000 --strict

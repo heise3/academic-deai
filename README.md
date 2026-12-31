@@ -4,7 +4,7 @@
 
 减少空泛开头、重复收尾和机械段落，同时核对事实、数字、引文、术语、证据强度与作者声音。可用于论文校对、语言润色、学术翻译和授权范围内的结构修订。
 
-**Version: 3.2.0 · MIT 开源 · 模型中立的 Agent Skill**
+**Version: 3.3.0 · MIT 开源 · 模型中立的 Agent Skill**
 
 Academic DeAI is a model-agnostic skill for Chinese and English academic editing, designed for the latest models across Agent platforms. It reduces formulaic framing and repetitive structure while protecting evidence, citations, and the author's intended claims.
 
@@ -17,6 +17,21 @@ Academic DeAI is a model-agnostic skill for Chinese and English academic editing
 | Cursor | `.cursor/skills/academic-deai/` |
 | Gemini CLI | `.gemini/skills/academic-deai/` |
 | OpenCode | `.opencode/skills/academic-deai/` |
+
+## 英文写作与句长检查
+
+英文摘要里，一句话容易同时挤进研究设计、两组结果和解释。3.3.0 会先理清比较，再选择在哪里断句。引言交代前人比较留下的疑问，讨论先回答问题，再解释可能的原因。改写时保留数字、引文和不确定性。
+
+[同一篇合成稿的三段改写](examples/english-rhythm/README.md)展示了怎样把估计值和置信区间留在一起，也展示了何时应当保留较长的句子。
+
+指定目标刊后，先核对作者指南，再读近半年 3–5 篇同体裁全文，参考其段落安排、术语和语气。英文正文与投稿信分开测量，平均句长目标为 16–22 词，中位数为 16–20 词。超过 30 词的句子争取控制在 5% 以内，上限为 8%，原则上避免超过 35 词。摘要与 Research in Context 每句尽量在 25 词内，最多 28 词。这些是本项目的编辑目标，各刊的实际写法会有差异。
+
+```sh
+python3 scripts/sentence_rhythm.py manuscript.docx --strict
+python3 scripts/sentence_rhythm.py abstract.txt --section abstract --excerpts
+```
+
+脚本按章节标记长句、连续短句和嵌套括号，默认不打印原文。检查后仍要回看前后句的逻辑与证据。详见[写作与计数规则](references/english-rhythm.md)。
 
 ## 改写前后
 
@@ -48,6 +63,11 @@ Academic DeAI is a model-agnostic skill for Chinese and English academic editing
 ## 使用方式
 
 各平台的显式调用语法不同；已经加载 Skill 时，可以先用自然语言指定任务：
+
+```text
+用 Academic DeAI 按目标刊风格改写英文摘要、引言和讨论。
+实测句长，保留比较对象、随访时间和置信区间，避免把解释写成结论。
+```
 
 ```text
 用 Academic DeAI 润色下面的中文讨论部分。

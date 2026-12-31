@@ -34,10 +34,8 @@ Clones already have origin. Inspect an existing origin before replacing it. Comm
 
 After the push, check the [GitHub Actions run](https://github.com/heise3/academic-deai/actions). Use the version from VERSION for a release tag and attach an archive verified against that commit. Local tests alone do not establish remote CI success.
 
-For 3.1.0, publish both `academic-deai-3.1.0.zip` (the complete source/skill tree) and `academic-deai-promotion-3.1.0.zip` (the contents of examples/social-demo as a standalone directory), with SHA-256 files. Keep demonstrations in the full archive because README and documentation link to them. Verify both extracted archives, internal links, JSON records and PNG dimensions; the standard CI does not establish media rendering or archive correctness.
+For 3.3.0, use `academic-deai-3.3.0.zip` for the complete tree with the top-level directory `academic-deai`. The optional `academic-deai-promotion-3.3.0.zip` contains `examples/social-demo` as a standalone directory. Keep the new English writing example in the full package. Include SHA-256 files. Verify archive contents against the target commit, including internal links, JSON and PNG dimensions.
 
 ## Release description
 
-Academic DeAI 3.1.0 presents a model-independent academic editing skill for the latest models across Agent platforms. It adds official installation guidance, four complete synthetic editing demonstrations, claim-review records, and ready-to-use social publication materials. Existing academic editing decisions and text audit tools remain available.
-
-No detector-score or general writing-quality gain is claimed.
+Academic DeAI 3.3.0 adds English section guidance and a local sentence-length check. The new synthetic example follows a single comparison through an abstract, an introduction and a discussion. The older social demonstrations remain unchanged.

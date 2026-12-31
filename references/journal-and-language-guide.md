@@ -29,6 +29,8 @@ Use section function, language conventions, and the requested target format to c
 
 ## English editing priorities
 
+Use the [English sentence and section guide](english-rhythm.md) to study the target journal, draft each section and measure the result. Check how the sections work together. The question at the end of the Introduction should be recognizable in the first answer in the Discussion.
+
 1. Put the informational subject near the finite verb.
 2. Resolve long noun stacks and unclear modifier attachment.
 3. Choose tense by rhetorical function and journal convention.

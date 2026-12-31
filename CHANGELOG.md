@@ -1,5 +1,11 @@
 # Changelog
 
+## 3.3.0 — 2026-12-30
+
+- Added journal-specific English drafting and editing guidance for abstracts, introductions, discussions, Research in Context and cover letters.
+- Added `scripts/sentence_rhythm.py` with section statistics, sentence locations, optional excerpts, JSON and strict checks. Existing style audit output is unchanged.
+- Added a synthetic before-and-after example with a comparison, interval and two possible explanations, plus tests for word counts, boundaries and document handling.
+
 ## 3.2.0 — 2026-11-21
 
 - Expanded both English and Chinese pattern libraries (`scripts/style_patterns.py`, `references/source-patterns.md`, `references/bilingual-and-translation.md`) beyond legacy clichés to cover modern synthesis templates: English meta-roadmap review leads, participial tail stacking, paired `versus` contrasts, and generic translational closers; Chinese symmetrical compression sentences, two-hurdle/conditional-counsel prose, meta-summary verbs, and redundant full-mechanism recaps.
